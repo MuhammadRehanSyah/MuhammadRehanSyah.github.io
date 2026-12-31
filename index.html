@@ -107,11 +107,11 @@
       ::selection { background: var(--accent-light); color: var(--bg-dark); }
 
       .container {
-        width: min(1180px, calc(100% - 2rem));
+        width: calc(100% - 2rem);
         margin-inline: auto;
       }
       @media (min-width: 768px) {
-        .container { width: min(1180px, calc(100% - 4rem)); }
+        .container { width: calc(100% - clamp(4rem, 8vw, 10rem)); }
       }
 
       /* ---------- Scroll Progress Hairline ---------- */
